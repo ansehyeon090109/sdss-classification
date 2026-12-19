@@ -12,6 +12,8 @@
 1. https://www.kaggle.com/datasets/fedesoriano/stellar-classification-dataset-sdss17 에서 zip 다운로드
 2. 압축을 풀어 `data/star_classification.csv` 위치에 둔다 (100,000행 / 18열)
 
+※ 이 저장소에는 `data/star_classification.csv` 가 이미 포함되어 있다. 위 단계는 데이터 출처 확인용이다.
+
 ## 실행 환경
 
 ```
