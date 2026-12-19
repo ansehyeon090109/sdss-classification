@@ -17,7 +17,8 @@ df["i_z"] = df["i"] - df["z"]
 
 # redshift 와 각종 ID, 좌표는 쓰지 않는다 (CLAUDE.md 참고).
 features = mags + ["u_g", "g_r", "r_i", "i_z"]
-data = df[features + ["class"]]
+# redshift 는 특성이 아니다. 07번 누수 실험에서만 쓰려고 같이 저장해 둔다.
+data = df[features + ["redshift", "class"]]
 
 # 60 / 20 / 20, class 비율 유지
 train, rest = train_test_split(data, test_size=0.4, stratify=data["class"], random_state=42)
